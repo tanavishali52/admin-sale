@@ -1,0 +1,7 @@
+{
+  "/admin-panel/page": "app/admin-panel/page.js",
+  "/salesman-panel/page": "app/salesman-panel/page.js",
+  "/page": "app/page.js",
+  "/admin-panel/[section]/page": "app/admin-panel/[section]/page.js",
+  "/salesman-panel/[section]/page": "app/salesman-panel/[section]/page.js"
+}
